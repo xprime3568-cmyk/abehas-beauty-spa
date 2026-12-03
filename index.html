@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abeha's Beauty Spa Aesthetics | Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo-area">
+        <img src="logo.jpg" alt="Abeha's Beauty Spa Aesthetics" class="logo-img" />
+        <div class="logo-text">
+          <h1>Abeha's</h1>
+          <p>Beauty Spa Aesthetics</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-item active"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="patients.html" class="nav-item"><i class="fas fa-user-injured"></i> Patients</a>
+        <a href="appointments.html" class="nav-item"><i class="fas fa-calendar-check"></i> Appointments</a>
+        <a href="#" class="nav-item"><i class="fas fa-ticket-alt"></i> Token Queue</a>
+        <a href="services.html" class="nav-item"><i class="fas fa-spa"></i> Service Catalogue</a>
+        <a href="#" class="nav-item"><i class="fas fa-hand-holding-medical"></i> Treatments</a>
+        <a href="#" class="nav-item"><i class="fas fa-file-invoice-dollar"></i> Billing</a>
+        <a href="#" class="nav-item"><i class="fas fa-credit-card"></i> Payments</a>
+        <a href="#" class="nav-item"><i class="fas fa-box-open"></i> Packages</a>
+        <a href="#" class="nav-item"><i class="fas fa-user-md"></i> Doctors</a>
+        <a href="#" class="nav-item"><i class="fas fa-users"></i> Staff</a>
+        <a href="#" class="nav-item"><i class="fas fa-boxes"></i> Inventory</a>
+        <a href="#" class="nav-item"><i class="fas fa-chart-line"></i> Reports</a>
+        <a href="#" class="nav-item"><i class="fas fa-cog"></i> Settings</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-info">
+          <div class="avatar">A</div>
+          <div>
+            <strong>Admin</strong>
+            <small>Super Administrator</small>
+          </div>
+        </div>
+        <a href="login.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i></a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="topbar">
+        <div class="page-title">
+          <h2>Dashboard</h2>
+          <p>Welcome back to Abeha's Beauty Spa Aesthetics</p>
+        </div>
+        <div class="topbar-right">
+          <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search patient, invoice, token..." />
+          </div>
+          <button class="icon-btn"><i class="fas fa-bell"></i><span class="badge">3</span></button>
+          <button class="icon-btn"><i class="fas fa-envelope"></i></button>
+        </div>
+      </header>
+
+      <!-- Stats Cards -->
+      <section class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon pink"><i class="fas fa-users"></i></div>
+          <div class="stat-info">
+            <h3>1,248</h3>
+            <p>Total Patients</p>
+          </div>
+          <span class="stat-trend up">+12 today</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon gold"><i class="fas fa-calendar-day"></i></div>
+          <div class="stat-info">
+            <h3>28</h3>
+            <p>Appointments Today</p>
+          </div>
+          <span class="stat-trend">8 waiting</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon green"><i class="fas fa-ticket-alt"></i></div>
+          <div class="stat-info">
+            <h3>Token 14</h3>
+            <p>Current Token</p>
+          </div>
+          <span class="stat-trend">Next: 15</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon purple"><i class="fas fa-money-bill-wave"></i></div>
+          <div class="stat-info">
+            <h3>Rs. 86,400</h3>
+            <p>Today's Revenue</p>
+          </div>
+          <span class="stat-trend up">+18%</span>
+        </div>
+      </section>
+
+      <!-- Charts + Recent -->
+      <section class="content-grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>Revenue Overview</h3>
+            <select class="select-sm">
+              <option>This Month</option>
+              <option>Last Month</option>
+              <option>This Year</option>
+            </select>
+          </div>
+          <div class="chart-placeholder">
+            <div class="bar-chart">
+              <div class="bar" style="height: 60%"><span>Mon</span></div>
+              <div class="bar" style="height: 80%"><span>Tue</span></div>
+              <div class="bar" style="height: 45%"><span>Wed</span></div>
+              <div class="bar" style="height: 90%"><span>Thu</span></div>
+              <div class="bar" style="height: 70%"><span>Fri</span></div>
+              <div class="bar" style="height: 55%"><span>Sat</span></div>
+              <div class="bar" style="height: 40%"><span>Sun</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Today's Appointments</h3>
+            <a href="appointments.html" class="link">View All</a>
+          </div>
+          <div class="appointment-list">
+            <div class="appt-item">
+              <div class="appt-time">10:00 AM</div>
+              <div class="appt-info">
+                <strong>Ayesha Khan</strong>
+                <span>HydraFacial • Dr. Sara</span>
+              </div>
+              <span class="status waiting">Waiting</span>
+            </div>
+            <div class="appt-item">
+              <div class="appt-time">10:30 AM</div>
+              <div class="appt-info">
+                <strong>Fatima Ali</strong>
+                <span>Pico Laser • Dr. Ahmed</span>
+              </div>
+              <span class="status inprogress">In Progress</span>
+            </div>
+            <div class="appt-item">
+              <div class="appt-time">11:00 AM</div>
+              <div class="appt-info">
+                <strong>Maria Hussain</strong>
+                <span>PRP Treatment • Dr. Sara</span>
+              </div>
+              <span class="status booked">Booked</span>
+            </div>
+            <div class="appt-item">
+              <div class="appt-time">11:30 AM</div>
+              <div class="appt-info">
+                <strong>Sana Raza</strong>
+                <span>Acne Treatment • Dr. Ahmed</span>
+              </div>
+              <span class="status booked">Booked</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Section -->
+      <section class="content-grid three">
+        <div class="card">
+          <div class="card-header">
+            <h3>Popular Services</h3>
+          </div>
+          <div class="service-list">
+            <div class="service-item">
+              <span class="service-name">HydraFacial</span>
+              <span class="service-count">42 this month</span>
+            </div>
+            <div class="service-item">
+              <span class="service-name">Laser Hair Removal</span>
+              <span class="service-count">38 this month</span>
+            </div>
+            <div class="service-item">
+              <span class="service-name">Pico Laser</span>
+              <span class="service-count">31 this month</span>
+            </div>
+            <div class="service-item">
+              <span class="service-name">PRP Treatment</span>
+              <span class="service-count">27 this month</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Recent Payments</h3>
+          </div>
+          <div class="payment-list">
+            <div class="payment-item">
+              <div>
+                <strong>Ayesha Khan</strong>
+                <small>INV-2024-0842</small>
+              </div>
+              <span class="amount">Rs. 12,000</span>
+            </div>
+            <div class="payment-item">
+              <div>
+                <strong>Fatima Ali</strong>
+                <small>INV-2024-0841</small>
+              </div>
+              <span class="amount">Rs. 8,500</span>
+            </div>
+            <div class="payment-item">
+              <div>
+                <strong>Maria Hussain</strong>
+                <small>INV-2024-0840</small>
+              </div>
+              <span class="amount">Rs. 15,000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Quick Actions</h3>
+          </div>
+          <div class="quick-actions">
+            <button class="action-btn"><i class="fas fa-user-plus"></i> New Patient</button>
+            <button class="action-btn"><i class="fas fa-calendar-plus"></i> Book Appointment</button>
+            <button class="action-btn"><i class="fas fa-ticket-alt"></i> Generate Token</button>
+            <button class="action-btn"><i class="fas fa-file-invoice"></i> Create Invoice</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
